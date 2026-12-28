@@ -45,15 +45,14 @@ Upload a photo, use the camera or paste a museum image link. The website has 5 p
 ## What is in this folder?
 | Folder | What is inside |
 |---|---|
-| [`notebooks/`](notebooks/) | The final notebook, and all my earlier attempts in `earlier_attempts/` |
+| [`notebooks/`](notebooks/) | The final notebook, and my earlier attempts in `earlier_attempts/` |
 | [`data_preparation/`](data_preparation/) | Code to download, check, clean and explore the photos |
-| [`data/`](data/) | Tables about the photos |
+| [`data/`](data/) | A table and a chart about the photos |
 | [`results/`](results/) | Charts and results |
 | [`presentation/`](presentation/) | My slides |
 | [`website/`](website/) | The website code and the smaller models |
-| [`met_lens_app/`](met_lens_app/) | The first version of the app, made with Gradio |
 
-**Not here because of the size:** the 5,000 photos (`data_preparation/download_images.ipynb` downloads them) and the full ConvNeXtTiny model (107 MB). The Gradio app needs `ConvNeXtTiny.keras`, and the notebook creates it.
+**Not here because of the size:** the 5,000 photos (`data_preparation/download_images.ipynb` downloads them) and the full-size models. The website uses smaller copies of them.
 
 ## How to run it
 - **Website:** open the link above. Or run this in the main folder, then open http://localhost:8000

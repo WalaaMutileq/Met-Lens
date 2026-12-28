@@ -11,10 +11,12 @@ Met Lens looks at a photo of an artwork and suggests its department at **The Met
 **By:** Walaa Husain | **Graduation project at General Assembly**, DSB PT4 - Bahrain 2026
 
 ## The problem
-The museum has a very large collection, and sorting new photos by department takes time. Objects from different departments can look similar. For example, Egyptian and Greek and Roman objects can share the same materials, colors and shapes.
+Museum experts look at the real object, not only at a photo. But objects from different departments can look the same. For example, Egyptian and Greek and Roman objects can share the same materials, colors and shapes. So mistakes can still happen, and checking the details takes time. An object in the wrong department is hard to find.
+
+**My question:** can a model give experts a second opinion from one photo?
 
 ## The solution
-A deep learning model that predicts the department from the photo only. The model suggests, and a person makes the final decision.
+A deep learning model that suggests the department from a photo. It is a quick second opinion: the expert checks the real object and makes the final decision.
 
 **Who is it for?** Museum staff and collection managers first, then researchers, students and visitors.
 

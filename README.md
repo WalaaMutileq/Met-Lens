@@ -8,7 +8,7 @@ Met Lens looks at a photo of an artwork and suggests its department at **The Met
 
 **[Open the website](https://walaamutileq.github.io/Met-Lens/)** | **[Final notebook](notebooks/Met_Department_Classification.ipynb)** | **[Presentation](presentation/Met_Lens_Presentation.pptx)**
 
-**By:** Walaa Husain | **Graduation project at General Assembly**, DSB PT4 - Bahrain 2026
+**By:** Walaa Husain | **Capstone project at General Assembly**, DSB PT4 - Bahrain 2026
 
 ## The problem
 Museum staff look at the real object, not only at a photo. But mistakes can still happen, for two reasons:
@@ -44,6 +44,13 @@ A deep learning model that suggests the department from a photo. It is a quick s
 
 ## The website
 Upload a photo, use the camera or paste a museum image link. The website has 5 parts: Identify, Search, Explore, Play and About. It works in English and Arabic.
+
+### How to use it
+1. Open **[the website](https://walaamutileq.github.io/Met-Lens/)** on a phone or a computer. No account is needed.
+2. Go to **Identify** and upload a photo, take one with the camera, or paste a museum image link.
+3. Wait for the models to load. The first visit takes longer.
+4. Read the answer: the department and how sure each model is. The color map shows where the model looked.
+5. Try the other parts: **Search**, **Explore** and **Play**. You can change the language to Arabic.
 
 ![Where each model looked](results/website.png)
 

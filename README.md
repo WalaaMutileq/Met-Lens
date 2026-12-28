@@ -22,6 +22,7 @@ A deep learning model that suggests the department from a photo. It is a quick s
 
 ## The data
 - **5,000 photos** from [The Met Open Access](https://github.com/metmuseum/openaccess): 1,000 for each department.
+- **How I got them:** my Python code asked [The Met Collection API](https://metmuseum.github.io/) for each object, checked that it is free to use, saved its photo and skipped duplicates. See [`download_images.ipynb`](data_preparation/download_images.ipynb).
 - **5 departments:** Arms and Armor, Asian Art, Costume Institute, Egyptian Art, Greek and Roman Art.
 
 ## The results (800 test photos)

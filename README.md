@@ -1,3 +1,5 @@
+<img src="results/ga_logo.png" alt="General Assembly logo" width="80">
+
 # Met Lens: Which Museum Department?
 
 ![Met Lens](results/cover.png)
@@ -6,7 +8,7 @@ Met Lens looks at a photo of an artwork and suggests its department at **The Met
 
 **[Open the website](https://walaamutileq.github.io/Met-Lens/)** | **[Final notebook](notebooks/Met_Department_Classification.ipynb)** | **[Presentation](presentation/Met_Lens_Presentation.pptx)**
 
-**By:** Walaa Husain | **Cohort:** DSB PT4 - Bahrain 2026
+**By:** Walaa Husain | **Graduation project at General Assembly**, DSB PT4 - Bahrain 2026
 
 ## The problem
 The museum has a very large collection, and sorting new photos by department takes time. Objects from different departments can look similar. For example, Egyptian and Greek and Roman objects can share the same materials, colors and shapes.
@@ -73,4 +75,4 @@ More photos, more departments, phone photos, and more Egyptian, Greek and Roman 
 - [SigLIP 2](https://huggingface.co/google/siglip2-base-patch16-224) by Google (Apache 2.0). ConvNeXtTiny and EfficientNetV2B0 from Keras.
 - [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) by Microsoft (MIT)
 
-This is a student project. It is not an official website of The Met.
+This is a student project. It is not an official website of The Met or General Assembly.

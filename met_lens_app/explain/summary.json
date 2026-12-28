@@ -1,0 +1,63 @@
+{
+  "object_id": 543997,
+  "true": "Egyptian Art",
+  "title": "Relief from the Offering Niche of Inpuemhat",
+  "models": {
+    "SigLIP 2": [
+      [
+        "Egyptian Art",
+        0.946
+      ],
+      [
+        "Greek and Roman Art",
+        0.029
+      ],
+      [
+        "Asian Art",
+        0.025
+      ]
+    ],
+    "ConvNeXtTiny": [
+      [
+        "Egyptian Art",
+        0.992
+      ],
+      [
+        "Greek and Roman Art",
+        0.008
+      ],
+      [
+        "Asian Art",
+        0.0
+      ]
+    ],
+    "EfficientNetV2B0": [
+      [
+        "Egyptian Art",
+        0.916
+      ],
+      [
+        "Greek and Roman Art",
+        0.07
+      ],
+      [
+        "Arms and Armor",
+        0.012
+      ]
+    ]
+  },
+  "notes": {
+    "SigLIP 2": [
+      "Looks at many small spots on the carved stone. About half of its attention also fell on the empty border we add around the photo, which is not shown here.",
+      "ينظر إلى نقاط صغيرة كثيرة على الحجر المنحوت. ونصف اهتمامه تقريبًا وقع على الإطار الفارغ الذي نضيفه حول الصورة، وهو لا يظهر هنا."
+    ],
+    "ConvNeXtTiny": [
+      "Looks at most of the stone, strongest on its right side.",
+      "ينظر إلى معظم سطح الحجر، وأكثر شيء على الجهة اليمنى."
+    ],
+    "EfficientNetV2B0": [
+      "Focuses on the middle of the relief, where the carved lines are.",
+      "يركّز على منتصف النقش حيث الخطوط المنحوتة."
+    ]
+  }
+}

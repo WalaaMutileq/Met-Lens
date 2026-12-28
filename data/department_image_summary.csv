@@ -1,0 +1,10 @@
+Department,Target Images,Total Objects,Public Domain Objects,"PD With Images (search, first 10k)",Objects Checked via API,Available Images,Successfully Downloaded Images,Failed Downloads,Duplicates Skipped,"Reached 1,000 Target",Shortage
+European Sculpture and Decorative Arts,1000,43977,38703,9511,1034,1033,1000,1,34,True,0
+Photographs,1000,39583,7278,2244,992,992,1000,0,3,True,0
+Asian Art,1000,37326,31653,9619,1008,1008,1000,1,6,True,0
+Greek and Roman Art,1000,33629,30183,9999,1008,1008,1000,0,2,True,0
+Costume Institute,1000,31898,8152,3467,1008,1008,1000,0,1,True,0
+Egyptian Art,1000,28159,13727,9527,1012,1011,1000,3,5,True,0
+Islamic Art,1000,15756,13492,9251,1008,1008,1000,0,2,True,0
+Arms and Armor,1000,13768,7592,7591,1016,1016,1000,0,12,True,0
+Musical Instruments,1000,5269,2548,2546,1008,1008,1000,1,4,True,0

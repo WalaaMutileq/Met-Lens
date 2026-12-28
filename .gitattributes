@@ -1,0 +1,5 @@
+*.bin binary
+*.wasm binary
+*.keras binary
+*.npy binary
+*.pptx binary

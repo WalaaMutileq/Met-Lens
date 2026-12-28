@@ -1,0 +1,9 @@
+gradio
+torch
+transformers
+sentencepiece
+keras
+pandas
+numpy
+pillow
+requests

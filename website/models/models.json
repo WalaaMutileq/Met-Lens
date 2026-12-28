@@ -1,0 +1,1 @@
+{"SigLIP 2": {"parts": ["models/SigLIP_2.0.bin", "models/SigLIP_2.1.bin", "models/SigLIP_2.2.bin", "models/SigLIP_2.3.bin", "models/SigLIP_2.4.bin", "models/SigLIP_2.5.bin"], "size": 112038789}, "ConvNeXtTiny": {"parts": ["models/ConvNeXtTiny.0.bin", "models/ConvNeXtTiny.1.bin"], "size": 28875384}, "EfficientNetV2B0": {"parts": ["models/EfficientNetV2B0.0.bin"], "size": 7772514}}

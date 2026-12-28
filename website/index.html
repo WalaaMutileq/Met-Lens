@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Met Lens</title>
+<meta name="description" content="Give Met Lens a photo of an artwork and it suggests its department at The Metropolitan Museum of Art.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="gradio-container" id="page">
+  <div id="langs"><button data-lang="en">English</button><button data-lang="ar">العربية</button></div>
+  <div id="hero"></div>
+  <div class="tab-container" role="tablist" id="tabs">
+    <button role="tab" data-tab="identify" data-t="tab1"></button>
+    <button role="tab" data-tab="search" data-t="tab2"></button>
+    <button role="tab" data-tab="explore" data-t="tab3"></button>
+    <button role="tab" data-tab="play" data-t="tab5"></button>
+    <button role="tab" data-tab="about" data-t="tab4"></button>
+  </div>
+
+  <section id="tab-identify">
+    <div class="two-columns">
+      <div>
+        <label id="drop" tabindex="0">
+          <input type="file" id="file" accept="image/*">
+          <img id="preview" alt="" hidden>
+          <video id="video" playsinline muted hidden></video>
+          <span id="drop-text"><b>📷</b><span data-t="photo"></span></span>
+        </label>
+        <button class="secondary" id="camera"></button>
+        <label class="field"><span data-t="link"></span><input type="url" id="url" dir="ltr" placeholder="https://images.metmuseum.org/...jpg"></label>
+        <button class="primary" id="go" data-t="go"></button>
+        <div id="progress" hidden><span></span><div class="bar"><i></i></div></div>
+      </div>
+      <div>
+        <div id="guide" aria-live="polite"></div>
+        <div id="feedback" hidden>
+          <b data-t="right"></b>
+          <div class="row"><button class="secondary" id="yes" data-t="yes"></button><button class="secondary" id="no" data-t="no"></button></div>
+          <p id="thanks"></p>
+        </div>
+      </div>
+    </div>
+    <div id="cam"></div>
+    <div id="similar"></div>
+  </section>
+
+  <section id="tab-search" hidden>
+    <form id="search-form">
+      <label class="field grow"><span data-t="query"></span><input id="query" dir="auto"></label>
+      <label class="field"><span data-t="dept"></span><select id="search-dept"></select></label>
+      <button class="primary" data-t="search_go"></button>
+    </form>
+    <div id="search-result"></div>
+  </section>
+
+  <section id="tab-explore" hidden>
+    <div id="spotlight"></div>
+    <h3 data-t="rooms"></h3>
+    <div id="rooms"></div>
+    <div id="filters" class="row">
+      <label class="field"><span data-t="culture_f"></span><select id="culture"></select></label>
+      <label class="check"><input type="checkbox" id="on-view"><span data-t="on_view"></span></label>
+      <button class="secondary" id="shuffle" data-t="shuffle"></button>
+    </div>
+    <div id="explore-result"></div>
+  </section>
+
+  <section id="tab-play" hidden>
+    <div id="game"></div>
+    <div id="odd-gallery"></div>
+    <div id="reveal"></div>
+    <div class="row"><button class="primary" id="next" data-t="next_round" hidden></button><button class="secondary" id="new-game" data-t="new_game"></button></div>
+  </section>
+
+  <section id="tab-about" hidden></section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

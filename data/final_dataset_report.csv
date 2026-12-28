@@ -1,0 +1,11 @@
+Department,Target Images,Successfully Downloaded Images,Unique Images,Failed Downloads,Missing Images,Duplicates Skipped,Corrupted or Invalid Images,Padded Images,Full-frame Images (square artwork),Reached Target
+European Sculpture and Decorative Arts,1000,1000,1000,1,0,34,0,887,113,True
+Photographs,1000,1000,1000,0,0,3,0,994,6,True
+Asian Art,1000,1000,1000,1,0,6,0,982,18,True
+Greek and Roman Art,1000,1000,1000,0,0,2,0,682,318,True
+Costume Institute,1000,1000,1000,0,0,1,0,989,11,True
+Egyptian Art,1000,1000,1000,3,0,5,0,944,56,True
+Islamic Art,1000,1000,1000,0,0,2,0,937,63,True
+Arms and Armor,1000,1000,1000,0,0,12,0,839,161,True
+Musical Instruments,1000,1000,1000,1,0,4,0,991,9,True
+TOTAL,9000,9000,9000,6,0,69,0,8245,755,True

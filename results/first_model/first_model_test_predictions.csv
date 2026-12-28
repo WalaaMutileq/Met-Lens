@@ -1,0 +1,801 @@
+Object_ID,Department,predicted,confidence
+21871,Arms and Armor,Arms and Armor,0.971
+22014,Arms and Armor,Arms and Armor,0.998
+22058,Arms and Armor,Arms and Armor,1.0
+22067,Arms and Armor,Arms and Armor,0.872
+22080,Arms and Armor,Arms and Armor,0.922
+22192,Arms and Armor,Arms and Armor,1.0
+22199,Arms and Armor,Arms and Armor,1.0
+22208,Arms and Armor,Arms and Armor,0.998
+22282,Arms and Armor,Arms and Armor,0.912
+22334,Arms and Armor,Arms and Armor,0.994
+22444,Arms and Armor,Greek and Roman Art,0.534
+22454,Arms and Armor,Arms and Armor,0.468
+22533,Arms and Armor,Costume Institute,0.718
+22553,Arms and Armor,Arms and Armor,0.987
+22556,Arms and Armor,Arms and Armor,0.826
+22580,Arms and Armor,Arms and Armor,1.0
+22741,Arms and Armor,Arms and Armor,0.99
+22815,Arms and Armor,Arms and Armor,0.958
+22821,Arms and Armor,Arms and Armor,0.958
+22932,Arms and Armor,Arms and Armor,1.0
+23002,Arms and Armor,Arms and Armor,0.915
+23004,Arms and Armor,Arms and Armor,0.998
+23040,Arms and Armor,Arms and Armor,0.997
+23395,Arms and Armor,Arms and Armor,0.998
+23410,Arms and Armor,Arms and Armor,0.988
+23416,Arms and Armor,Arms and Armor,0.854
+23436,Arms and Armor,Arms and Armor,0.956
+23442,Arms and Armor,Arms and Armor,0.963
+23456,Arms and Armor,Arms and Armor,0.966
+23458,Arms and Armor,Arms and Armor,0.904
+23493,Arms and Armor,Arms and Armor,0.855
+23500,Arms and Armor,Arms and Armor,0.827
+23504,Arms and Armor,Arms and Armor,0.801
+23511,Arms and Armor,Egyptian Art,0.657
+23519,Arms and Armor,Arms and Armor,0.944
+23522,Arms and Armor,Arms and Armor,0.965
+23526,Arms and Armor,Arms and Armor,0.985
+23527,Arms and Armor,Arms and Armor,0.986
+23561,Arms and Armor,Arms and Armor,0.927
+23583,Arms and Armor,Arms and Armor,0.75
+23584,Arms and Armor,Arms and Armor,0.987
+23598,Arms and Armor,Arms and Armor,0.645
+23607,Arms and Armor,Arms and Armor,0.833
+23612,Arms and Armor,Arms and Armor,0.947
+23613,Arms and Armor,Arms and Armor,0.966
+23619,Arms and Armor,Arms and Armor,0.95
+23623,Arms and Armor,Arms and Armor,0.947
+23627,Arms and Armor,Arms and Armor,0.553
+23636,Arms and Armor,Arms and Armor,0.837
+23660,Arms and Armor,Arms and Armor,0.699
+23681,Arms and Armor,Egyptian Art,0.82
+23682,Arms and Armor,Arms and Armor,0.766
+23684,Arms and Armor,Egyptian Art,0.45
+23697,Arms and Armor,Arms and Armor,0.983
+23718,Arms and Armor,Arms and Armor,0.971
+23721,Arms and Armor,Arms and Armor,0.659
+23724,Arms and Armor,Arms and Armor,0.825
+23923,Arms and Armor,Arms and Armor,0.945
+23924,Arms and Armor,Arms and Armor,0.738
+23926,Arms and Armor,Arms and Armor,0.596
+23930,Arms and Armor,Arms and Armor,0.79
+24167,Arms and Armor,Arms and Armor,1.0
+24168,Arms and Armor,Arms and Armor,1.0
+24689,Arms and Armor,Arms and Armor,0.996
+24858,Arms and Armor,Arms and Armor,0.574
+24962,Arms and Armor,Arms and Armor,0.823
+24973,Arms and Armor,Arms and Armor,0.994
+24993,Arms and Armor,Arms and Armor,0.998
+25077,Arms and Armor,Arms and Armor,0.995
+25711,Arms and Armor,Arms and Armor,0.993
+25825,Arms and Armor,Asian Art,0.912
+26480,Arms and Armor,Arms and Armor,0.371
+26723,Arms and Armor,Arms and Armor,0.996
+26734,Arms and Armor,Arms and Armor,0.999
+26735,Arms and Armor,Arms and Armor,1.0
+27058,Arms and Armor,Arms and Armor,0.997
+27060,Arms and Armor,Arms and Armor,1.0
+27086,Arms and Armor,Arms and Armor,0.993
+27306,Arms and Armor,Arms and Armor,0.922
+27367,Arms and Armor,Asian Art,0.648
+27825,Arms and Armor,Arms and Armor,0.997
+27829,Arms and Armor,Arms and Armor,0.98
+27890,Arms and Armor,Arms and Armor,0.457
+27900,Arms and Armor,Arms and Armor,0.994
+27951,Arms and Armor,Arms and Armor,0.944
+29435,Arms and Armor,Arms and Armor,0.701
+29446,Arms and Armor,Arms and Armor,0.974
+29459,Arms and Armor,Arms and Armor,0.59
+29461,Arms and Armor,Asian Art,0.884
+29477,Arms and Armor,Arms and Armor,0.769
+29484,Arms and Armor,Arms and Armor,0.694
+29624,Arms and Armor,Arms and Armor,0.968
+30658,Arms and Armor,Arms and Armor,0.966
+30663,Arms and Armor,Arms and Armor,0.931
+30693,Arms and Armor,Arms and Armor,0.954
+30703,Arms and Armor,Arms and Armor,0.946
+30764,Arms and Armor,Arms and Armor,0.991
+30777,Arms and Armor,Arms and Armor,0.972
+30934,Arms and Armor,Arms and Armor,0.915
+31522,Arms and Armor,Arms and Armor,0.933
+31532,Arms and Armor,Arms and Armor,0.998
+31657,Arms and Armor,Arms and Armor,0.979
+31665,Arms and Armor,Arms and Armor,0.998
+31667,Arms and Armor,Arms and Armor,0.995
+31684,Arms and Armor,Arms and Armor,0.977
+31693,Arms and Armor,Arms and Armor,0.958
+31697,Arms and Armor,Arms and Armor,0.999
+31723,Arms and Armor,Arms and Armor,0.978
+31728,Arms and Armor,Arms and Armor,0.999
+31760,Arms and Armor,Arms and Armor,0.999
+31769,Arms and Armor,Arms and Armor,0.952
+31832,Arms and Armor,Arms and Armor,1.0
+31849,Arms and Armor,Arms and Armor,0.997
+31857,Arms and Armor,Arms and Armor,0.995
+32041,Arms and Armor,Arms and Armor,1.0
+32103,Arms and Armor,Arms and Armor,0.578
+32301,Arms and Armor,Arms and Armor,0.995
+32356,Arms and Armor,Arms and Armor,0.975
+33509,Arms and Armor,Arms and Armor,0.86
+33771,Arms and Armor,Arms and Armor,0.988
+33778,Arms and Armor,Arms and Armor,0.998
+33782,Arms and Armor,Arms and Armor,0.993
+33933,Arms and Armor,Arms and Armor,0.53
+33936,Arms and Armor,Greek and Roman Art,0.797
+33977,Arms and Armor,Arms and Armor,0.46
+33986,Arms and Armor,Arms and Armor,0.966
+34013,Arms and Armor,Arms and Armor,0.981
+34722,Arms and Armor,Arms and Armor,0.979
+34729,Arms and Armor,Arms and Armor,0.974
+34732,Arms and Armor,Arms and Armor,0.995
+34745,Arms and Armor,Arms and Armor,0.994
+34751,Arms and Armor,Arms and Armor,0.912
+34752,Arms and Armor,Arms and Armor,0.739
+34755,Arms and Armor,Arms and Armor,0.971
+34890,Arms and Armor,Arms and Armor,0.987
+35885,Arms and Armor,Asian Art,0.516
+35913,Arms and Armor,Arms and Armor,1.0
+633417,Arms and Armor,Arms and Armor,0.989
+652994,Arms and Armor,Arms and Armor,0.943
+653012,Arms and Armor,Asian Art,0.683
+653024,Arms and Armor,Asian Art,0.59
+667458,Arms and Armor,Arms and Armor,0.999
+681659,Arms and Armor,Arms and Armor,0.973
+722510,Arms and Armor,Arms and Armor,0.942
+923737,Arms and Armor,Arms and Armor,0.929
+36019,Asian Art,Asian Art,0.999
+36096,Asian Art,Asian Art,0.975
+36495,Asian Art,Asian Art,0.997
+36510,Asian Art,Asian Art,0.997
+36619,Asian Art,Asian Art,1.0
+36661,Asian Art,Asian Art,0.995
+36704,Asian Art,Asian Art,0.998
+36800,Asian Art,Asian Art,0.831
+36849,Asian Art,Asian Art,0.999
+36859,Asian Art,Asian Art,0.977
+36886,Asian Art,Asian Art,0.99
+36956,Asian Art,Asian Art,0.998
+36984,Asian Art,Asian Art,0.997
+37051,Asian Art,Asian Art,1.0
+37076,Asian Art,Asian Art,1.0
+37145,Asian Art,Asian Art,0.999
+37212,Asian Art,Asian Art,0.997
+37255,Asian Art,Asian Art,0.965
+37403,Asian Art,Asian Art,0.349
+37424,Asian Art,Asian Art,0.603
+37629,Asian Art,Costume Institute,0.713
+37639,Asian Art,Greek and Roman Art,0.753
+37689,Asian Art,Asian Art,0.98
+37694,Asian Art,Asian Art,0.952
+37702,Asian Art,Asian Art,0.987
+37796,Asian Art,Asian Art,0.652
+37862,Asian Art,Asian Art,0.988
+37871,Asian Art,Asian Art,0.999
+37921,Asian Art,Asian Art,0.521
+37961,Asian Art,Egyptian Art,0.744
+37968,Asian Art,Asian Art,0.998
+38030,Asian Art,Asian Art,0.546
+38312,Asian Art,Asian Art,0.998
+38402,Asian Art,Asian Art,0.506
+38515,Asian Art,Asian Art,0.924
+38541,Asian Art,Asian Art,0.998
+38651,Asian Art,Asian Art,0.879
+38701,Asian Art,Asian Art,0.949
+38729,Asian Art,Greek and Roman Art,0.52
+38800,Asian Art,Greek and Roman Art,0.537
+38882,Asian Art,Asian Art,0.916
+38947,Asian Art,Asian Art,0.999
+38952,Asian Art,Asian Art,0.999
+39039,Asian Art,Asian Art,0.993
+39101,Asian Art,Asian Art,1.0
+39434,Asian Art,Asian Art,0.688
+39453,Asian Art,Asian Art,0.87
+39474,Asian Art,Asian Art,0.601
+39475,Asian Art,Asian Art,0.865
+39627,Asian Art,Asian Art,0.995
+39643,Asian Art,Asian Art,0.885
+39667,Asian Art,Asian Art,0.982
+39712,Asian Art,Costume Institute,0.694
+39853,Asian Art,Asian Art,0.988
+40264,Asian Art,Asian Art,0.997
+40314,Asian Art,Asian Art,0.923
+40318,Asian Art,Arms and Armor,0.536
+40358,Asian Art,Asian Art,0.984
+40487,Asian Art,Egyptian Art,0.394
+40558,Asian Art,Costume Institute,0.492
+40575,Asian Art,Costume Institute,0.636
+40697,Asian Art,Asian Art,0.995
+40743,Asian Art,Asian Art,0.993
+40789,Asian Art,Asian Art,0.998
+40796,Asian Art,Arms and Armor,0.369
+40800,Asian Art,Asian Art,0.995
+40821,Asian Art,Asian Art,0.999
+40832,Asian Art,Asian Art,0.844
+41184,Asian Art,Asian Art,0.937
+41191,Asian Art,Asian Art,0.978
+41247,Asian Art,Asian Art,0.984
+41654,Asian Art,Asian Art,0.997
+41975,Asian Art,Asian Art,1.0
+41980,Asian Art,Asian Art,1.0
+41982,Asian Art,Asian Art,0.997
+41985,Asian Art,Asian Art,0.985
+42083,Asian Art,Asian Art,1.0
+42093,Asian Art,Asian Art,0.991
+42145,Asian Art,Asian Art,0.952
+42158,Asian Art,Asian Art,0.975
+42161,Asian Art,Asian Art,0.787
+42182,Asian Art,Asian Art,0.983
+42281,Asian Art,Asian Art,0.999
+42291,Asian Art,Asian Art,0.991
+42292,Asian Art,Asian Art,0.998
+42436,Asian Art,Asian Art,0.617
+42742,Asian Art,Asian Art,0.982
+42744,Asian Art,Asian Art,0.822
+42953,Asian Art,Egyptian Art,0.758
+43258,Asian Art,Asian Art,0.941
+43277,Asian Art,Asian Art,1.0
+43300,Asian Art,Asian Art,0.966
+43324,Asian Art,Asian Art,0.999
+43330,Asian Art,Asian Art,0.839
+43334,Asian Art,Asian Art,1.0
+43654,Asian Art,Asian Art,0.824
+43663,Asian Art,Egyptian Art,0.542
+43749,Asian Art,Asian Art,0.961
+43805,Asian Art,Asian Art,0.98
+43833,Asian Art,Asian Art,0.61
+43840,Asian Art,Asian Art,1.0
+43855,Asian Art,Asian Art,0.876
+43899,Asian Art,Asian Art,0.962
+43949,Asian Art,Asian Art,0.861
+43951,Asian Art,Asian Art,0.941
+43955,Asian Art,Asian Art,0.522
+43987,Asian Art,Greek and Roman Art,0.438
+44038,Asian Art,Asian Art,0.959
+44144,Asian Art,Asian Art,0.956
+44226,Asian Art,Asian Art,0.997
+44287,Asian Art,Asian Art,0.845
+44398,Asian Art,Greek and Roman Art,0.397
+44629,Asian Art,Asian Art,0.669
+44925,Asian Art,Asian Art,0.737
+44989,Asian Art,Asian Art,0.957
+45278,Asian Art,Asian Art,0.999
+45293,Asian Art,Asian Art,1.0
+45297,Asian Art,Asian Art,1.0
+45332,Asian Art,Asian Art,0.536
+45333,Asian Art,Asian Art,0.668
+45405,Asian Art,Asian Art,0.992
+45408,Asian Art,Asian Art,0.39
+45433,Asian Art,Greek and Roman Art,0.542
+45484,Asian Art,Asian Art,0.999
+45584,Asian Art,Asian Art,0.886
+45588,Asian Art,Asian Art,0.979
+45591,Asian Art,Asian Art,0.998
+45861,Asian Art,Asian Art,1.0
+45904,Asian Art,Asian Art,0.761
+46018,Asian Art,Asian Art,0.981
+46070,Asian Art,Asian Art,1.0
+46155,Asian Art,Asian Art,1.0
+46358,Asian Art,Asian Art,0.992
+46566,Asian Art,Asian Art,0.998
+46645,Asian Art,Asian Art,0.933
+46656,Asian Art,Asian Art,0.957
+46673,Asian Art,Asian Art,0.957
+46785,Asian Art,Asian Art,0.974
+46865,Asian Art,Asian Art,0.993
+46950,Asian Art,Asian Art,0.998
+47307,Asian Art,Asian Art,0.945
+47363,Asian Art,Asian Art,0.994
+47364,Asian Art,Asian Art,1.0
+47440,Asian Art,Asian Art,0.988
+47640,Asian Art,Asian Art,0.677
+47680,Asian Art,Asian Art,0.914
+47691,Asian Art,Asian Art,0.996
+47916,Asian Art,Asian Art,1.0
+47931,Asian Art,Asian Art,1.0
+47946,Asian Art,Asian Art,0.812
+100033,Costume Institute,Costume Institute,0.995
+100037,Costume Institute,Costume Institute,0.996
+100146,Costume Institute,Costume Institute,0.995
+100176,Costume Institute,Costume Institute,0.998
+100190,Costume Institute,Costume Institute,0.887
+101815,Costume Institute,Costume Institute,0.999
+101837,Costume Institute,Costume Institute,0.998
+102266,Costume Institute,Costume Institute,0.994
+102482,Costume Institute,Costume Institute,0.944
+102489,Costume Institute,Costume Institute,0.636
+102533,Costume Institute,Arms and Armor,0.814
+102535,Costume Institute,Costume Institute,0.916
+102536,Costume Institute,Costume Institute,0.875
+102576,Costume Institute,Costume Institute,0.998
+102614,Costume Institute,Costume Institute,0.956
+102887,Costume Institute,Costume Institute,0.989
+102951,Costume Institute,Costume Institute,1.0
+103001,Costume Institute,Costume Institute,0.999
+103022,Costume Institute,Costume Institute,0.897
+103026,Costume Institute,Costume Institute,0.995
+103033,Costume Institute,Costume Institute,0.999
+103080,Costume Institute,Costume Institute,0.996
+103117,Costume Institute,Costume Institute,0.999
+103131,Costume Institute,Costume Institute,0.995
+103149,Costume Institute,Costume Institute,0.989
+103402,Costume Institute,Costume Institute,0.996
+103403,Costume Institute,Costume Institute,0.998
+103497,Costume Institute,Costume Institute,0.991
+103501,Costume Institute,Costume Institute,1.0
+103510,Costume Institute,Costume Institute,0.989
+103515,Costume Institute,Costume Institute,1.0
+103516,Costume Institute,Costume Institute,0.992
+103536,Costume Institute,Costume Institute,0.999
+103542,Costume Institute,Costume Institute,0.999
+103567,Costume Institute,Costume Institute,0.995
+103568,Costume Institute,Costume Institute,1.0
+103571,Costume Institute,Costume Institute,0.996
+103581,Costume Institute,Costume Institute,0.976
+103644,Costume Institute,Costume Institute,0.999
+103681,Costume Institute,Costume Institute,0.998
+103810,Costume Institute,Costume Institute,1.0
+103977,Costume Institute,Costume Institute,0.994
+103979,Costume Institute,Costume Institute,1.0
+104019,Costume Institute,Costume Institute,0.704
+104024,Costume Institute,Costume Institute,0.993
+104380,Costume Institute,Costume Institute,0.997
+104519,Costume Institute,Costume Institute,0.995
+104649,Costume Institute,Costume Institute,0.999
+104700,Costume Institute,Costume Institute,0.999
+104761,Costume Institute,Costume Institute,0.998
+104765,Costume Institute,Costume Institute,0.841
+104915,Costume Institute,Costume Institute,0.995
+104935,Costume Institute,Costume Institute,0.999
+104967,Costume Institute,Costume Institute,0.995
+104972,Costume Institute,Costume Institute,0.999
+105037,Costume Institute,Costume Institute,0.937
+105231,Costume Institute,Costume Institute,0.993
+105336,Costume Institute,Costume Institute,0.993
+105358,Costume Institute,Costume Institute,0.998
+106065,Costume Institute,Costume Institute,0.998
+106429,Costume Institute,Costume Institute,0.996
+106534,Costume Institute,Costume Institute,0.997
+106571,Costume Institute,Costume Institute,0.993
+106615,Costume Institute,Costume Institute,0.998
+106616,Costume Institute,Costume Institute,0.99
+106891,Costume Institute,Costume Institute,0.976
+106979,Costume Institute,Costume Institute,0.996
+106982,Costume Institute,Costume Institute,0.999
+106983,Costume Institute,Costume Institute,0.996
+106984,Costume Institute,Costume Institute,0.996
+106986,Costume Institute,Costume Institute,0.997
+106990,Costume Institute,Costume Institute,0.993
+107006,Costume Institute,Costume Institute,0.994
+107008,Costume Institute,Costume Institute,0.985
+107009,Costume Institute,Costume Institute,0.998
+107010,Costume Institute,Costume Institute,0.99
+107014,Costume Institute,Costume Institute,0.995
+107017,Costume Institute,Costume Institute,0.986
+107021,Costume Institute,Costume Institute,0.998
+107110,Costume Institute,Costume Institute,0.98
+107112,Costume Institute,Costume Institute,0.985
+107150,Costume Institute,Costume Institute,0.997
+107157,Costume Institute,Costume Institute,0.994
+107166,Costume Institute,Costume Institute,0.999
+107208,Costume Institute,Costume Institute,1.0
+107211,Costume Institute,Costume Institute,0.997
+107213,Costume Institute,Costume Institute,0.998
+107214,Costume Institute,Costume Institute,0.997
+107215,Costume Institute,Costume Institute,0.997
+107645,Costume Institute,Costume Institute,0.997
+107668,Costume Institute,Costume Institute,0.992
+107684,Costume Institute,Costume Institute,0.998
+107712,Costume Institute,Costume Institute,0.994
+107718,Costume Institute,Costume Institute,0.999
+107719,Costume Institute,Costume Institute,1.0
+107733,Costume Institute,Costume Institute,0.998
+107750,Costume Institute,Costume Institute,0.997
+107761,Costume Institute,Costume Institute,1.0
+107767,Costume Institute,Costume Institute,0.998
+107774,Costume Institute,Costume Institute,0.998
+107794,Costume Institute,Costume Institute,0.997
+107833,Costume Institute,Costume Institute,0.996
+107869,Costume Institute,Costume Institute,0.997
+107891,Costume Institute,Costume Institute,0.999
+107892,Costume Institute,Costume Institute,0.999
+107934,Costume Institute,Costume Institute,0.995
+107959,Costume Institute,Costume Institute,0.965
+107965,Costume Institute,Costume Institute,0.994
+107969,Costume Institute,Costume Institute,0.998
+107979,Costume Institute,Costume Institute,0.991
+107985,Costume Institute,Costume Institute,0.998
+107999,Costume Institute,Costume Institute,0.987
+108001,Costume Institute,Costume Institute,0.966
+108015,Costume Institute,Costume Institute,0.997
+108026,Costume Institute,Costume Institute,0.998
+108027,Costume Institute,Costume Institute,0.999
+108028,Costume Institute,Costume Institute,0.998
+108052,Costume Institute,Costume Institute,0.998
+108061,Costume Institute,Costume Institute,0.993
+108062,Costume Institute,Costume Institute,0.976
+108074,Costume Institute,Costume Institute,0.998
+108075,Costume Institute,Costume Institute,0.996
+108081,Costume Institute,Costume Institute,0.997
+108092,Costume Institute,Costume Institute,0.993
+108095,Costume Institute,Costume Institute,0.996
+108097,Costume Institute,Costume Institute,0.996
+108098,Costume Institute,Costume Institute,0.998
+108110,Costume Institute,Costume Institute,0.994
+108161,Costume Institute,Costume Institute,0.997
+108176,Costume Institute,Costume Institute,0.996
+108189,Costume Institute,Costume Institute,0.999
+108198,Costume Institute,Costume Institute,0.998
+108372,Costume Institute,Costume Institute,0.999
+108376,Costume Institute,Costume Institute,0.995
+108410,Costume Institute,Costume Institute,0.963
+108411,Costume Institute,Costume Institute,0.995
+108423,Costume Institute,Costume Institute,0.996
+108424,Costume Institute,Costume Institute,0.98
+108603,Costume Institute,Costume Institute,0.995
+108653,Costume Institute,Costume Institute,0.988
+108839,Costume Institute,Costume Institute,0.998
+108973,Costume Institute,Costume Institute,1.0
+108975,Costume Institute,Costume Institute,0.997
+109007,Costume Institute,Costume Institute,0.998
+109030,Costume Institute,Costume Institute,1.0
+109131,Costume Institute,Costume Institute,0.99
+109208,Costume Institute,Costume Institute,0.996
+109220,Costume Institute,Costume Institute,0.999
+109254,Costume Institute,Costume Institute,0.999
+109259,Costume Institute,Costume Institute,0.999
+109272,Costume Institute,Costume Institute,0.998
+109781,Costume Institute,Costume Institute,0.999
+109874,Costume Institute,Costume Institute,0.997
+110245,Costume Institute,Costume Institute,0.982
+110752,Costume Institute,Arms and Armor,0.511
+111277,Costume Institute,Costume Institute,0.559
+112652,Costume Institute,Costume Institute,0.991
+112665,Costume Institute,Costume Institute,1.0
+112730,Costume Institute,Costume Institute,0.998
+112767,Costume Institute,Costume Institute,0.999
+112768,Costume Institute,Costume Institute,0.999
+112820,Costume Institute,Costume Institute,0.988
+112826,Costume Institute,Costume Institute,0.995
+113034,Costume Institute,Costume Institute,0.999
+113176,Costume Institute,Costume Institute,0.999
+115784,Costume Institute,Costume Institute,0.991
+115789,Costume Institute,Costume Institute,0.995
+115812,Costume Institute,Costume Institute,0.995
+115818,Costume Institute,Costume Institute,0.997
+115839,Costume Institute,Costume Institute,0.997
+116701,Costume Institute,Costume Institute,1.0
+116841,Costume Institute,Costume Institute,1.0
+118932,Costume Institute,Costume Institute,0.934
+118965,Costume Institute,Costume Institute,0.997
+119022,Costume Institute,Costume Institute,0.995
+119132,Costume Institute,Costume Institute,0.999
+119196,Costume Institute,Costume Institute,0.998
+119270,Costume Institute,Costume Institute,0.999
+119371,Costume Institute,Costume Institute,1.0
+119402,Costume Institute,Costume Institute,0.986
+119778,Costume Institute,Costume Institute,0.999
+119779,Costume Institute,Costume Institute,0.999
+120020,Costume Institute,Costume Institute,1.0
+120785,Costume Institute,Costume Institute,0.98
+120913,Costume Institute,Costume Institute,0.999
+120914,Costume Institute,Costume Institute,0.999
+120969,Costume Institute,Costume Institute,0.992
+121325,Costume Institute,Costume Institute,0.993
+121330,Costume Institute,Costume Institute,0.993
+122051,Costume Institute,Costume Institute,0.998
+122121,Costume Institute,Costume Institute,0.997
+122270,Costume Institute,Costume Institute,1.0
+122276,Costume Institute,Costume Institute,0.994
+122282,Costume Institute,Costume Institute,0.999
+122368,Costume Institute,Costume Institute,1.0
+122433,Costume Institute,Costume Institute,0.854
+122438,Costume Institute,Costume Institute,0.994
+122499,Costume Institute,Costume Institute,0.983
+122511,Costume Institute,Costume Institute,1.0
+122545,Costume Institute,Costume Institute,0.992
+122548,Costume Institute,Costume Institute,0.982
+122560,Costume Institute,Costume Institute,0.991
+122569,Costume Institute,Costume Institute,0.999
+123117,Costume Institute,Costume Institute,0.993
+123773,Costume Institute,Costume Institute,0.916
+329858,Egyptian Art,Egyptian Art,0.952
+543876,Egyptian Art,Egyptian Art,0.807
+543917,Egyptian Art,Egyptian Art,0.805
+543945,Egyptian Art,Egyptian Art,0.968
+543963,Egyptian Art,Egyptian Art,0.503
+543997,Egyptian Art,Egyptian Art,0.981
+544123,Egyptian Art,Egyptian Art,0.877
+544321,Egyptian Art,Egyptian Art,0.982
+544452,Egyptian Art,Egyptian Art,0.824
+544508,Egyptian Art,Egyptian Art,0.956
+544514,Egyptian Art,Egyptian Art,0.81
+544529,Egyptian Art,Egyptian Art,0.74
+544924,Egyptian Art,Egyptian Art,0.535
+544955,Egyptian Art,Egyptian Art,0.525
+545142,Egyptian Art,Greek and Roman Art,0.735
+545448,Egyptian Art,Egyptian Art,0.918
+545552,Egyptian Art,Egyptian Art,0.999
+545598,Egyptian Art,Greek and Roman Art,0.681
+545599,Egyptian Art,Egyptian Art,0.706
+545699,Egyptian Art,Egyptian Art,0.996
+545709,Egyptian Art,Egyptian Art,0.764
+546000,Egyptian Art,Egyptian Art,0.911
+546091,Egyptian Art,Egyptian Art,0.961
+546284,Egyptian Art,Egyptian Art,0.99
+546651,Egyptian Art,Egyptian Art,0.85
+546713,Egyptian Art,Egyptian Art,0.606
+546718,Egyptian Art,Egyptian Art,0.949
+546752,Egyptian Art,Greek and Roman Art,0.946
+546841,Egyptian Art,Asian Art,0.386
+546956,Egyptian Art,Egyptian Art,0.994
+546990,Egyptian Art,Egyptian Art,0.692
+546993,Egyptian Art,Asian Art,0.491
+546999,Egyptian Art,Egyptian Art,0.999
+547142,Egyptian Art,Egyptian Art,0.771
+547162,Egyptian Art,Egyptian Art,0.908
+547213,Egyptian Art,Greek and Roman Art,0.599
+547227,Egyptian Art,Greek and Roman Art,0.653
+547368,Egyptian Art,Egyptian Art,0.562
+547475,Egyptian Art,Egyptian Art,0.641
+547499,Egyptian Art,Egyptian Art,0.982
+547618,Egyptian Art,Egyptian Art,0.989
+547621,Egyptian Art,Egyptian Art,0.987
+547650,Egyptian Art,Arms and Armor,0.906
+547709,Egyptian Art,Egyptian Art,0.998
+547712,Egyptian Art,Egyptian Art,0.657
+547755,Egyptian Art,Egyptian Art,0.939
+547756,Egyptian Art,Egyptian Art,0.972
+547810,Egyptian Art,Asian Art,0.508
+547811,Egyptian Art,Egyptian Art,0.639
+547870,Egyptian Art,Arms and Armor,0.434
+548213,Egyptian Art,Egyptian Art,0.813
+548285,Egyptian Art,Egyptian Art,0.391
+548596,Egyptian Art,Egyptian Art,0.981
+548862,Egyptian Art,Egyptian Art,0.522
+548929,Egyptian Art,Egyptian Art,0.791
+548932,Egyptian Art,Greek and Roman Art,0.426
+549043,Egyptian Art,Egyptian Art,0.862
+549127,Egyptian Art,Egyptian Art,0.824
+549137,Egyptian Art,Egyptian Art,0.989
+549140,Egyptian Art,Greek and Roman Art,0.474
+549250,Egyptian Art,Egyptian Art,0.881
+549330,Egyptian Art,Egyptian Art,0.682
+549627,Egyptian Art,Egyptian Art,0.887
+549668,Egyptian Art,Egyptian Art,0.948
+549678,Egyptian Art,Egyptian Art,0.901
+549690,Egyptian Art,Egyptian Art,0.97
+549767,Egyptian Art,Egyptian Art,0.994
+549834,Egyptian Art,Egyptian Art,0.979
+549964,Egyptian Art,Egyptian Art,0.91
+549966,Egyptian Art,Egyptian Art,0.92
+549987,Egyptian Art,Egyptian Art,0.925
+550318,Egyptian Art,Egyptian Art,0.988
+550321,Egyptian Art,Egyptian Art,0.95
+550833,Egyptian Art,Greek and Roman Art,0.788
+550923,Egyptian Art,Greek and Roman Art,0.367
+550958,Egyptian Art,Egyptian Art,0.981
+550961,Egyptian Art,Egyptian Art,0.868
+551018,Egyptian Art,Egyptian Art,0.806
+551224,Egyptian Art,Egyptian Art,0.759
+551301,Egyptian Art,Asian Art,0.864
+551490,Egyptian Art,Egyptian Art,0.974
+551511,Egyptian Art,Egyptian Art,0.816
+551523,Egyptian Art,Egyptian Art,0.936
+551621,Egyptian Art,Egyptian Art,0.657
+551657,Egyptian Art,Egyptian Art,0.924
+551965,Egyptian Art,Egyptian Art,0.737
+551991,Egyptian Art,Egyptian Art,0.613
+552091,Egyptian Art,Egyptian Art,0.825
+552155,Egyptian Art,Egyptian Art,0.831
+552315,Egyptian Art,Egyptian Art,0.502
+552376,Egyptian Art,Egyptian Art,0.869
+552604,Egyptian Art,Egyptian Art,0.696
+552609,Egyptian Art,Egyptian Art,0.997
+552782,Egyptian Art,Asian Art,0.495
+552831,Egyptian Art,Egyptian Art,0.957
+553290,Egyptian Art,Egyptian Art,0.929
+553616,Egyptian Art,Egyptian Art,0.879
+553661,Egyptian Art,Egyptian Art,0.964
+553820,Egyptian Art,Egyptian Art,0.658
+554442,Egyptian Art,Egyptian Art,0.989
+554461,Egyptian Art,Egyptian Art,0.988
+554484,Egyptian Art,Egyptian Art,0.937
+554490,Egyptian Art,Egyptian Art,0.804
+554735,Egyptian Art,Egyptian Art,0.998
+554768,Egyptian Art,Egyptian Art,0.99
+554769,Egyptian Art,Egyptian Art,0.96
+555007,Egyptian Art,Egyptian Art,0.958
+555022,Egyptian Art,Egyptian Art,0.873
+555533,Egyptian Art,Egyptian Art,0.976
+555612,Egyptian Art,Arms and Armor,0.539
+555806,Egyptian Art,Egyptian Art,0.781
+555894,Egyptian Art,Asian Art,0.86
+556117,Egyptian Art,Greek and Roman Art,0.602
+556637,Egyptian Art,Egyptian Art,0.895
+556757,Egyptian Art,Egyptian Art,0.852
+556798,Egyptian Art,Egyptian Art,0.726
+556975,Egyptian Art,Egyptian Art,0.449
+557043,Egyptian Art,Egyptian Art,0.965
+557083,Egyptian Art,Egyptian Art,0.939
+557198,Egyptian Art,Egyptian Art,0.989
+557211,Egyptian Art,Egyptian Art,0.935
+557273,Egyptian Art,Egyptian Art,0.906
+557489,Egyptian Art,Egyptian Art,0.643
+557616,Egyptian Art,Egyptian Art,0.535
+557617,Egyptian Art,Egyptian Art,0.826
+557713,Egyptian Art,Egyptian Art,0.855
+558042,Egyptian Art,Costume Institute,0.291
+558075,Egyptian Art,Egyptian Art,0.738
+558267,Egyptian Art,Egyptian Art,0.619
+558362,Egyptian Art,Egyptian Art,0.614
+558605,Egyptian Art,Egyptian Art,0.999
+559079,Egyptian Art,Egyptian Art,0.89
+559120,Egyptian Art,Egyptian Art,0.772
+559149,Egyptian Art,Egyptian Art,0.472
+559212,Egyptian Art,Egyptian Art,0.988
+559226,Egyptian Art,Egyptian Art,0.969
+559238,Egyptian Art,Egyptian Art,0.95
+559269,Egyptian Art,Egyptian Art,0.989
+559270,Egyptian Art,Egyptian Art,0.816
+559273,Egyptian Art,Egyptian Art,0.995
+559494,Egyptian Art,Egyptian Art,0.786
+559745,Egyptian Art,Greek and Roman Art,0.742
+560015,Egyptian Art,Egyptian Art,0.974
+560060,Egyptian Art,Egyptian Art,0.95
+560187,Egyptian Art,Egyptian Art,0.838
+560231,Egyptian Art,Egyptian Art,0.859
+560698,Egyptian Art,Egyptian Art,0.995
+560744,Egyptian Art,Egyptian Art,0.95
+560841,Egyptian Art,Egyptian Art,0.886
+561056,Egyptian Art,Egyptian Art,0.843
+239739,Greek and Roman Art,Greek and Roman Art,0.883
+239827,Greek and Roman Art,Greek and Roman Art,0.916
+239864,Greek and Roman Art,Greek and Roman Art,0.987
+240056,Greek and Roman Art,Greek and Roman Art,0.961
+240462,Greek and Roman Art,Greek and Roman Art,0.965
+240555,Greek and Roman Art,Greek and Roman Art,0.964
+240854,Greek and Roman Art,Greek and Roman Art,0.702
+241116,Greek and Roman Art,Greek and Roman Art,0.74
+241122,Greek and Roman Art,Greek and Roman Art,0.638
+241186,Greek and Roman Art,Greek and Roman Art,0.888
+241233,Greek and Roman Art,Greek and Roman Art,0.939
+241300,Greek and Roman Art,Greek and Roman Art,0.856
+241379,Greek and Roman Art,Greek and Roman Art,0.992
+241413,Greek and Roman Art,Greek and Roman Art,0.87
+241437,Greek and Roman Art,Greek and Roman Art,0.66
+241456,Greek and Roman Art,Greek and Roman Art,0.901
+241472,Greek and Roman Art,Greek and Roman Art,0.874
+241482,Greek and Roman Art,Greek and Roman Art,0.925
+241483,Greek and Roman Art,Greek and Roman Art,0.729
+241505,Greek and Roman Art,Greek and Roman Art,0.966
+241515,Greek and Roman Art,Greek and Roman Art,0.97
+241525,Greek and Roman Art,Greek and Roman Art,0.839
+241526,Greek and Roman Art,Greek and Roman Art,0.783
+241528,Greek and Roman Art,Greek and Roman Art,0.885
+241535,Greek and Roman Art,Egyptian Art,0.535
+241540,Greek and Roman Art,Greek and Roman Art,0.797
+241548,Greek and Roman Art,Greek and Roman Art,0.977
+241563,Greek and Roman Art,Greek and Roman Art,0.919
+241564,Greek and Roman Art,Greek and Roman Art,0.991
+241578,Greek and Roman Art,Greek and Roman Art,0.682
+241579,Greek and Roman Art,Greek and Roman Art,0.505
+241640,Greek and Roman Art,Greek and Roman Art,0.957
+241648,Greek and Roman Art,Greek and Roman Art,0.606
+241650,Greek and Roman Art,Greek and Roman Art,0.911
+241665,Greek and Roman Art,Greek and Roman Art,0.923
+241670,Greek and Roman Art,Greek and Roman Art,0.745
+241680,Greek and Roman Art,Greek and Roman Art,0.734
+241693,Greek and Roman Art,Greek and Roman Art,0.912
+241702,Greek and Roman Art,Greek and Roman Art,0.92
+241714,Greek and Roman Art,Greek and Roman Art,0.911
+241715,Greek and Roman Art,Greek and Roman Art,0.954
+241744,Greek and Roman Art,Greek and Roman Art,0.869
+241756,Greek and Roman Art,Greek and Roman Art,0.969
+241762,Greek and Roman Art,Greek and Roman Art,0.502
+241781,Greek and Roman Art,Egyptian Art,0.731
+241782,Greek and Roman Art,Egyptian Art,0.568
+241790,Greek and Roman Art,Egyptian Art,0.685
+241806,Greek and Roman Art,Greek and Roman Art,0.772
+241808,Greek and Roman Art,Greek and Roman Art,0.806
+242030,Greek and Roman Art,Greek and Roman Art,0.526
+242104,Greek and Roman Art,Greek and Roman Art,0.923
+242162,Greek and Roman Art,Egyptian Art,0.396
+242242,Greek and Roman Art,Greek and Roman Art,0.998
+242634,Greek and Roman Art,Egyptian Art,0.492
+242663,Greek and Roman Art,Greek and Roman Art,0.985
+242689,Greek and Roman Art,Greek and Roman Art,0.948
+242722,Greek and Roman Art,Egyptian Art,0.613
+242755,Greek and Roman Art,Greek and Roman Art,0.914
+242824,Greek and Roman Art,Egyptian Art,0.82
+242833,Greek and Roman Art,Egyptian Art,0.505
+242898,Greek and Roman Art,Greek and Roman Art,0.555
+242942,Greek and Roman Art,Greek and Roman Art,0.92
+242955,Greek and Roman Art,Greek and Roman Art,0.952
+242956,Greek and Roman Art,Greek and Roman Art,0.77
+243154,Greek and Roman Art,Greek and Roman Art,0.967
+243156,Greek and Roman Art,Greek and Roman Art,0.737
+243184,Greek and Roman Art,Greek and Roman Art,0.938
+243188,Greek and Roman Art,Greek and Roman Art,0.986
+243193,Greek and Roman Art,Greek and Roman Art,0.979
+243233,Greek and Roman Art,Greek and Roman Art,0.993
+243328,Greek and Roman Art,Greek and Roman Art,0.742
+243510,Greek and Roman Art,Greek and Roman Art,0.958
+243511,Greek and Roman Art,Greek and Roman Art,0.79
+243516,Greek and Roman Art,Greek and Roman Art,0.7
+244006,Greek and Roman Art,Greek and Roman Art,0.978
+244011,Greek and Roman Art,Greek and Roman Art,0.955
+244092,Greek and Roman Art,Greek and Roman Art,0.969
+244103,Greek and Roman Art,Greek and Roman Art,0.774
+244104,Greek and Roman Art,Greek and Roman Art,0.797
+244249,Greek and Roman Art,Greek and Roman Art,0.908
+244425,Greek and Roman Art,Greek and Roman Art,0.723
+244437,Greek and Roman Art,Greek and Roman Art,0.897
+244615,Greek and Roman Art,Greek and Roman Art,0.933
+244619,Greek and Roman Art,Greek and Roman Art,0.936
+244720,Greek and Roman Art,Greek and Roman Art,0.538
+244914,Greek and Roman Art,Greek and Roman Art,0.551
+244940,Greek and Roman Art,Greek and Roman Art,0.617
+245159,Greek and Roman Art,Greek and Roman Art,0.997
+245286,Greek and Roman Art,Greek and Roman Art,0.667
+245387,Greek and Roman Art,Greek and Roman Art,0.957
+245429,Greek and Roman Art,Greek and Roman Art,0.977
+245846,Greek and Roman Art,Egyptian Art,0.631
+245885,Greek and Roman Art,Greek and Roman Art,0.989
+246085,Greek and Roman Art,Greek and Roman Art,0.941
+246143,Greek and Roman Art,Greek and Roman Art,0.955
+246381,Greek and Roman Art,Greek and Roman Art,0.85
+246549,Greek and Roman Art,Greek and Roman Art,0.985
+246565,Greek and Roman Art,Greek and Roman Art,0.994
+246591,Greek and Roman Art,Greek and Roman Art,0.932
+246595,Greek and Roman Art,Greek and Roman Art,0.988
+246688,Greek and Roman Art,Greek and Roman Art,0.989
+246766,Greek and Roman Art,Greek and Roman Art,0.554
+246848,Greek and Roman Art,Greek and Roman Art,0.638
+246935,Greek and Roman Art,Greek and Roman Art,0.996
+247061,Greek and Roman Art,Greek and Roman Art,0.908
+247330,Greek and Roman Art,Greek and Roman Art,0.99
+247390,Greek and Roman Art,Greek and Roman Art,0.999
+247403,Greek and Roman Art,Greek and Roman Art,0.993
+247561,Greek and Roman Art,Greek and Roman Art,0.999
+247579,Greek and Roman Art,Greek and Roman Art,0.999
+248139,Greek and Roman Art,Greek and Roman Art,0.966
+248566,Greek and Roman Art,Greek and Roman Art,0.832
+248604,Greek and Roman Art,Greek and Roman Art,0.981
+248685,Greek and Roman Art,Greek and Roman Art,0.733
+248690,Greek and Roman Art,Greek and Roman Art,0.999
+248710,Greek and Roman Art,Greek and Roman Art,0.982
+248747,Greek and Roman Art,Greek and Roman Art,0.721
+248880,Greek and Roman Art,Greek and Roman Art,0.901
+249069,Greek and Roman Art,Greek and Roman Art,0.994
+249094,Greek and Roman Art,Greek and Roman Art,0.658
+249392,Greek and Roman Art,Greek and Roman Art,0.823
+249442,Greek and Roman Art,Greek and Roman Art,0.876
+249468,Greek and Roman Art,Greek and Roman Art,0.863
+249490,Greek and Roman Art,Greek and Roman Art,0.989
+249592,Greek and Roman Art,Greek and Roman Art,0.725
+249642,Greek and Roman Art,Greek and Roman Art,0.977
+249660,Greek and Roman Art,Egyptian Art,0.581
+249689,Greek and Roman Art,Greek and Roman Art,0.636
+249716,Greek and Roman Art,Egyptian Art,0.768
+249737,Greek and Roman Art,Greek and Roman Art,0.614
+249808,Greek and Roman Art,Greek and Roman Art,0.816
+249836,Greek and Roman Art,Greek and Roman Art,0.996
+249939,Greek and Roman Art,Greek and Roman Art,0.532
+249984,Greek and Roman Art,Greek and Roman Art,0.95
+250023,Greek and Roman Art,Greek and Roman Art,0.865
+250036,Greek and Roman Art,Egyptian Art,0.542
+250132,Greek and Roman Art,Egyptian Art,0.496
+250255,Greek and Roman Art,Greek and Roman Art,0.946
+250257,Greek and Roman Art,Egyptian Art,0.68
+250437,Greek and Roman Art,Greek and Roman Art,0.774
+250646,Greek and Roman Art,Greek and Roman Art,0.877
+250858,Greek and Roman Art,Egyptian Art,0.553
+251021,Greek and Roman Art,Greek and Roman Art,0.912
+251196,Greek and Roman Art,Greek and Roman Art,0.691
+251363,Greek and Roman Art,Greek and Roman Art,0.999
+251377,Greek and Roman Art,Greek and Roman Art,0.388
+251533,Greek and Roman Art,Arms and Armor,0.715
+251536,Greek and Roman Art,Greek and Roman Art,0.957
+251570,Greek and Roman Art,Greek and Roman Art,0.697
+251631,Greek and Roman Art,Greek and Roman Art,0.929

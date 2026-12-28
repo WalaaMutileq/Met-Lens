@@ -1,0 +1,77 @@
+# Met Lens: Which Museum Department?
+
+![Met Lens](results/cover.png)
+
+Met Lens looks at a photo of an artwork and suggests its department at **The Metropolitan Museum of Art**. It also shows where the model looked.
+
+**[Open the website](https://walaamutileq.github.io/Met-Lens/)** | **[Final notebook](notebooks/Met_Department_Classification.ipynb)** | **[Presentation](presentation/Met_Lens_Presentation.pptx)**
+
+**By:** Walaa Husain | **Cohort:** DSB PT4 - Bahrain 2026
+
+## The problem
+The museum has a very large collection, and sorting new photos by department takes time. Objects from different departments can look similar. For example, Egyptian and Greek and Roman objects can share the same materials, colors and shapes.
+
+## The solution
+A deep learning model that predicts the department from the photo only. The model suggests, and a person makes the final decision.
+
+**Who is it for?** Museum staff and collection managers first, then researchers, students and visitors.
+
+## The data
+- **5,000 photos** from [The Met Open Access](https://github.com/metmuseum/openaccess): 1,000 for each department.
+- **5 departments:** Arms and Armor, Asian Art, Costume Institute, Egyptian Art, Greek and Roman Art.
+
+## The results (800 test photos)
+| Model | Test accuracy | F1-score |
+|---|---|---|
+| **SigLIP 2 + Keras layer (best)** | **0.922** | **0.918** |
+| ConvNeXtTiny | 0.884 | 0.878 |
+| EfficientNetV2B0 | 0.868 | 0.861 |
+
+- **My goal was 85% accuracy**, and SigLIP 2 reached 92.2%.
+- **Easiest department:** Costume Institute. **Hardest:** Egyptian Art (F1 0.85), often mixed with Greek and Roman Art.
+- I also tried SVM and Random Forest on the SigLIP 2 features. The results are in the notebook.
+
+![Confusion matrix](results/confusion_matrix_SigLIP2.png)
+
+## The website
+Upload a photo, use the camera or paste a museum image link. The website has 5 parts: Identify, Search, Explore, Play and About. It works in English and Arabic.
+
+![Where each model looked](results/website.png)
+
+- The 3 models run in your browser, so your photo is not sent anywhere.
+- The first visit downloads about 150 MB. After that the models are saved in your browser.
+- The models were made smaller for the browser, so the percentages can be a little different from the notebook.
+
+## What is in this folder?
+| Folder | What is inside |
+|---|---|
+| [`notebooks/`](notebooks/) | The final notebook, and all my earlier attempts in `earlier_attempts/` |
+| [`data_preparation/`](data_preparation/) | Code to download, check, clean and explore the photos |
+| [`data/`](data/) | Tables about the photos |
+| [`results/`](results/) | Charts and results |
+| [`presentation/`](presentation/) | My slides |
+| [`website/`](website/) | The website code and the smaller models |
+| [`met_lens_app/`](met_lens_app/) | The first version of the app, made with Gradio |
+
+**Not here because of the size:** the 5,000 photos (`data_preparation/download_images.ipynb` downloads them) and the full ConvNeXtTiny model (107 MB). The Gradio app needs `ConvNeXtTiny.keras`, and the notebook creates it.
+
+## How to run it
+- **Website:** open the link above. Or run this in the main folder, then open http://localhost:8000
+  ```
+  python -m http.server 8000 --directory website
+  ```
+- **Notebook:** open it in Google Colab with a GPU.
+
+## Limitations
+- The model knows only 5 departments. Other artworks still get one of the 5 names.
+- It learned from clean museum photos, so phone photos may be harder.
+
+## What comes next
+More photos, more departments, phone photos, and more Egyptian, Greek and Roman examples.
+
+## Credits
+- Photos and data: [The Met Open Access](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access) (public domain)
+- [SigLIP 2](https://huggingface.co/google/siglip2-base-patch16-224) by Google (Apache 2.0). ConvNeXtTiny and EfficientNetV2B0 from Keras.
+- [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) by Microsoft (MIT)
+
+This is a student project. It is not an official website of The Met.
